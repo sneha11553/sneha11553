@@ -18,18 +18,11 @@
 
 <a name="about"></a>
 
-<table width="100%">
-<tr>
-<td width="68%" valign="top">
+<div align="center">
 
-## About Me. 😊
+<img src="assets/about.svg" alt="About Me" width="100%" />
 
-- 🎓 Computer Engineering student
-- 💻 Code ➜ Eat ➜ Sleep ➜ Repeat 🔁
-- 🌐 Full-stack developer — web & mobile apps
-- 🤖 Exploring AI agents and RAG systems
-- 🎨 Love building clean, intuitive user interfaces
-- 🤝 Open to collaborating on real-world projects
+</div>
 
 <details>
 <summary><b>🏆 Hackathons — click to expand</b></summary>
@@ -51,15 +44,6 @@
 - Software Architecture & Deployment
 
 </details>
-
-</td>
-<td width="32%" align="center" valign="middle">
-
-<img src="assets/coder.svg" alt="coding" width="240" />
-
-</td>
-</tr>
-</table>
 
 <a name="skills"></a>
 

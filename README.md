@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/neon-banner.svg" alt="Sneha Garde — Full-Stack Developer" width="100%" />
+<img src="assets/neon-banner.svg" alt="sneha11553 — Full-Stack Developer" width="100%" />
 
 </div>
 
@@ -52,18 +52,21 @@
 <div align="center">
 
 <img height="170" src="https://streak-stats.demolab.com?user=sneha11553&background=0d1117&ring=ff7ad9&fire=ff7ad9&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff7ad9&sideLabels=c9d1d9&dates=8b949e&border=30363d&hide_border=false" />
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sneha11553&show_icons=true&bg_color=0d1117&title_color=ff7ad9&text_color=c9d1d9&icon_color=b86bff&border_color=30363d&rank_icon=github" />
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneha11553&layout=compact&bg_color=0d1117&title_color=ff7ad9&text_color=c9d1d9&border_color=30363d" />
-<img height="150" src="https://github-readme-activity-graph.vercel.app/graph?username=sneha11553&bg_color=0d1117&color=ff7ad9&line=b86bff&point=ffffff&area=true&area_color=b86bff&hide_border=false&border=30363d&title_color=ff7ad9" />
+<br/><br/>
 
-<br/>
+<img src="https://img.shields.io/github/followers/sneha11553?style=for-the-badge&logo=github&color=ff4fd8&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=sneha11553&label=PROFILE+VIEWS&style=for-the-badge&color=b86bff&labelColor=0d1117" />
+
+<br/><br/>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sneha11553/sneha11553/output/github-contribution-grid-snake-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sneha11553/sneha11553/output/github-contribution-grid-snake.svg">
 <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sneha11553/sneha11553/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4fd8,100:4de1ff&height=90&section=footer" width="100%" />
 
